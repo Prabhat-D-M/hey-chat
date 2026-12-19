@@ -1,0 +1,4 @@
+Silero VAD by Silero Team. MIT license in LICENSE-silero.
+https://github.com/snakers4/silero-vad
+ONNX asset provided by sherpa-onnx
+https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx

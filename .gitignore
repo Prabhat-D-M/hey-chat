@@ -1,0 +1,11 @@
+.venv/
+model/
+whisper/
+__pycache__/
+*.py[cod]
+.env*
+vosk-model/
+ggml-*.bin
+kokoro/
+listening/*.onnx
+listening/tokenizer.json

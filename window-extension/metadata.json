@@ -1,0 +1,7 @@
+{
+    "uuid": "heychat-windows@local",
+    "name": "Hey Chat Windows",
+    "description": "Allows Hey Chat to list app windows and manage them and workspaces during your unlocked session.",
+    "shell-version": ["46", "47", "48", "49", "50"],
+    "version": 1
+}

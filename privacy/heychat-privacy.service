@@ -1,0 +1,14 @@
+[Unit]
+Description=Microphone and camera activity indicators
+PartOf=graphical-session.target
+After=graphical-session-pre.target pipewire.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.local/share/heychat-privacy/monitor.py
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+
+[Install]
+WantedBy=graphical-session.target

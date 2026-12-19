@@ -1,0 +1,11 @@
+numpy==2.2.6; python_version < "3.14"
+numpy>=2.3.3,<3; python_version >= "3.14"
+webrtcvad-wheels==2.0.14
+websockets==15.0.1
+vosk==0.3.45
+pywhispercpp==1.5.1
+requests>=2.31,<3
+sherpa-onnx==1.13.8
+onnxruntime>=1.22,<2
+tokenizers>=0.21,<0.24
+playwright>=1.50,<2
